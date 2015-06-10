@@ -7,6 +7,8 @@
 
 ## 回路図
 
+![raspberrypi led schematic](images/raspberrypi_led_schematic.png)
+
 ## OSインストール後、1回だけ実施
 
 GPIOを操作するには、Root権限もしくはGPIO権限が必要となります。
