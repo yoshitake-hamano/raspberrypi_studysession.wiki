@@ -7,7 +7,6 @@
 
 * Lesson
     * [[買っておくべきもの|Lesson/買っておくべきもの]]
-    * [買っておくべきもの](Lesson/買っておくべきもの)
-    * [Ruby WEBrickを利用したLEDチカチカ](Lesson/LEDチカチカ/RubyWEBrick)
+    * [[Ruby WEBrickを利用したLEDチカチカ|Lesson/LEDチカチカ/RubyWEBrick]]
 * 個人のページ
-    * [浜野](個人のページ/浜野)
+    * [[浜野|個人のページ/浜野]]
