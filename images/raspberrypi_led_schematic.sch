@@ -1,0 +1,23 @@
+v 20110115 2
+C 46500 44300 1 0 0 rpi-gpio.sym
+{
+T 51900 50200 5 10 0 0 0 0 1
+device=RPI-GPIO
+T 49400 48900 5 10 1 1 0 3 1
+refdes=CONN?
+}
+C 44600 48000 1 0 0 gnd-1.sym
+C 45600 48200 1 0 0 resistor-1.sym
+{
+T 45900 48600 5 10 0 0 0 0 1
+device=RESISTOR
+T 45800 48500 5 10 1 1 0 0 1
+refdes=R 100Ω
+}
+C 45600 48500 1 180 0 diode-1.sym
+{
+T 45200 47900 5 10 0 0 180 0 1
+device=DIODE
+T 45300 48000 5 10 1 1 180 0 1
+refdes=LED
+}
