@@ -19,7 +19,9 @@ $ sudo chmod -aG gpio pi
 ## OS起動後、1回だけ実施
 
 ````.bash
+# GPIO4を使用する
 $ echo 4 > /sys/class/gpio/export
+# GPIOを出力ピンとして利用する
 $ echo out > /sys/class/gpio/gpio4/direction
 ````
 
@@ -35,4 +37,12 @@ $ echo 1 > /sys/class/gpio/gpio4/value
 
 ````.bash
 $ echo 0 > /sys/class/gpio/gpio4/value
+````
+
+## ON/OFF切り替え
+
+1秒ごとにON, OFFを切り替えます
+
+````.bash
+$ while true; do echo 1 > /sys/class/gpio/gpio4/value; sleep 1; echo 0 > /sys/class/gpio/gpio4/value; sleep 1; done
 ````
