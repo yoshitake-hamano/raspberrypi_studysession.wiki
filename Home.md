@@ -6,6 +6,7 @@
 # Link
 
 * Lesson
+    * [[買っておくべきもの|Lesson/買っておくべきもの]]
     * [買っておくべきもの](Lesson/買っておくべきもの)
     * [Ruby WEBrickを利用したLEDチカチカ](Lesson/LEDチカチカ/RubyWEBrick)
 * 個人のページ
