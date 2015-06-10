@@ -13,8 +13,8 @@
 # Link
 
 * Lesson
-    * [[買っておくべきもの|Lesson/買っておくべきもの]]
-    * [[コマンドラインからLEDチカチカ|Lesson/LEDチカチカ/Bash]]
-    * [[Ruby WEBrickを利用したLEDチカチカ|Lesson/LEDチカチカ/RubyWEBrick]]
+    1. [[買っておくべきもの|Lesson/買っておくべきもの]]
+    1. [[コマンドラインからLEDチカチカ|Lesson/LEDチカチカ/Bash]]
+    1. [[Ruby WEBrickを利用したLEDチカチカ|Lesson/LEDチカチカ/RubyWEBrick]]
 * 個人のページ
     * [[浜野|個人のページ/浜野]]
