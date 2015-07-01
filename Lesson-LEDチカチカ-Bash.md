@@ -15,7 +15,7 @@ GPIOを操作するには、Root権限もしくはGPIO権限が必要となり�
 この例では、デフォルトユーザであるpiをGPIOグループに所属させることで上記を満たします。
 
 ````.bash
-$ sudo chmod -aG gpio pi
+$ sudo usermod -aG gpio pi
 ````
 
 ## OS起動後、1回だけ実施
