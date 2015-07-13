@@ -18,6 +18,7 @@
     1. [[コマンドラインからLEDチカチカ|Lesson/LEDチカチカ/Bash]]
 * GitHub
     * [Ruby WEBrick LEDチカチカ](https://github.com/yoshitake-hamano/raspberrypi_ruby_webio)
+    * [Go言語 LEDチカチカ](https://github.com/yoshitake-hamano/raspberrypi_golang_webio)
 * 個人のページ
     * [[浜野|個人のページ/浜野]]
     * [[福島|個人のページ/福島]]
