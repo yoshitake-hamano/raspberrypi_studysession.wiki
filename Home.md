@@ -17,7 +17,7 @@
     1. [[便利な物|Lesson/便利な物]]
     1. [[コマンドラインからLEDチカチカ|Lesson/LEDチカチカ/Bash]]
 * GitHub
-    * [Ruby WEBrick LEDチカチカ](https://github.com/yoshitake-hamano/raspberrypi_led_server)
+    * [Ruby WEBrick LEDチカチカ](https://github.com/yoshitake-hamano/raspberrypi_ruby_webio)
 * 個人のページ
     * [[浜野|個人のページ/浜野]]
     * [[福島|個人のページ/福島]]
