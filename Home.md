@@ -16,6 +16,7 @@
     1. [[最初に買う物|Lesson/最初に買う物]]
     1. [[便利な物|Lesson/便利な物]]
     1. [[コマンドラインからLEDチカチカ|Lesson/LEDチカチカ/Bash]]
+* TIPS
 * GitHub
     * [Ruby WEBrick LEDチカチカ](https://github.com/yoshitake-hamano/raspberrypi_ruby_webio)
     * [Go言語 LEDチカチカ](https://github.com/yoshitake-hamano/raspberrypi_golang_webio)
