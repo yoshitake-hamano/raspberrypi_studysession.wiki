@@ -18,6 +18,7 @@
     1. [[コマンドラインからLEDチカチカ|Lesson/LEDチカチカ/Bash]]
     1. [[CPU温度を観測|Lesson/CPU温度]]
     1. [[トランジスタでDC Motor制御|Lesson/DCMotor]]
+    1. [[Aruduino UnoとI2C接続|Lesson/AruduinoUnoとI2C接続]]
 * TIPS
 * GitHub
     * [Ruby WEBrick LEDチカチカ](https://github.com/yoshitake-hamano/raspberrypi_ruby_webio)

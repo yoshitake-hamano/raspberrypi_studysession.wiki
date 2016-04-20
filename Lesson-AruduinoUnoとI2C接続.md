@@ -3,8 +3,8 @@
 Raspberry piとAruduino UnoをI2C接続する。
 Raspberry PiをMasterとしArduino UnoをSlaveとして接続することで、
 
-- Raspberry PiはTCP/IPのGateway
-- Arduino UnoはSensor、もしくはActuator
+* Raspberry PiはTCP/IPのGateway
+* Arduino UnoはSensor、もしくはActuator
 
 と分担して実装することが可能となる。
 Raspberry Piにない機能、ADCなどを使用出来るようになるので
@@ -22,8 +22,8 @@ Raspberry Piにない機能、ADCなどを使用出来るようになるので
 
 ## 設定
 
-- Raspberry PiからI2Cを使えるように設定（未説明）
-- Raspberry PiとAruduino Unoを接続（未説明）
+* Raspberry PiからI2Cを使えるように設定（未説明）
+* Raspberry PiとAruduino Unoを接続（未説明）
 
 上記準備は揃っているものとする。
 
@@ -31,11 +31,11 @@ Raspberry Piにない機能、ADCなどを使用出来るようになるので
 
 ## 機能概要
 
-- Slave Addressは0x04
-- 0x01をi2csetされたらLED13（Aruduino Uno上のLED）をトグル
-- i2csetされたら値を保持(received)
-- i2csetされたら値をprint
-- i2cgetされたらreceivedを返す
+* Slave Addressは0x04
+* 0x01をi2csetされたらLED13（Aruduino Uno上のLED）をトグル
+* i2csetされたら値を保持(received)
+* i2csetされたら値をprint
+* i2cgetされたらreceivedを返す
 
 ## ソースコード
 
